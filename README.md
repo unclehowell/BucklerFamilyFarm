@@ -1,6 +1,6 @@
 # BucklerFamilyFarm · main
 
-Great House Farm (Tŷ Mawr) site source, published by the Williams–Buckler family.
+Great House Farm (Tŷ Mawr) site source, maintained for the Williams–Buckler Family Estate and Trust.
 
 
 ## Rights and licence

@@ -36,9 +36,9 @@ FOOT_LINKS = [("Licence", "/licence/"), ("Privacy", "/privacy/"), ("Cookies", "/
 
 def footer():
     links = " ".join(f'<a href="{BASE}{u}">{t}</a>' for t, u in FOOT_LINKS)
-    return (f'<footer class="ghf-legal-foot" data-ghf-legal-foot="1"><p><strong>© Williams–Buckler Family Estate and Trust. All rights reserved. Licence terms apply.</strong></p>'
+    return (f'<footer class="ghf-legal-foot" data-ghf-legal-foot="1"><p><strong>© Trustees of the Williams–Buckler Family Estate and Trust. All rights reserved. Licence terms apply.</strong></p>'
             f'<nav aria-label="Legal">{links}</nav>'
-            f'<p>Rights holder and licensing authority: Williams–Buckler Family Estate and Trust.</p>'
+            f'<p>Rights holder and licensing authority: trustee(s) of the Williams–Buckler Family Estate and Trust.</p>'
             f'<p>{TEMPLATE_NOTE} — Sion\'s Tab agent</p></footer>')
 
 def page(slug, title, desc, body, kicker="Legal"):
